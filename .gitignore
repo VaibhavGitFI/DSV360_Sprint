@@ -1,0 +1,24 @@
+node_modules/
+./node_modules
+
+# Dev scripts, test files, and archived docs
+_dev_scripts/
+
+# Build outputs
+.build/
+react-app/build/
+
+# Debug logs
+catalyst-debug.log
+
+# OS files
+.DS_Store
+
+# IDE files
+.idea/
+.classpath
+.project
+.output/
+
+# Environment files
+.env
